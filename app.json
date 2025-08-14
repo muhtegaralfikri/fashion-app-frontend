@@ -37,6 +37,19 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3eaf7dc1-1e2f-4cd0-93a8-54fe48a0fc8f"
+      }
+    },
+    "owner": "muhtegaralfikri",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3eaf7dc1-1e2f-4cd0-93a8-54fe48a0fc8f"
     }
   }
 }
